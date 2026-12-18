@@ -1,46 +1,42 @@
-SEAT – Smart Event Automated Ticketing System
+# SEAT – Smart Event Automated Ticketing System
 
-📌 Project Overview
+## 📌 Project Overview
 
-SEAT (Smart Event Automated Ticketing System) is a web-based application designed to simplify and automate event management processes. The system provides an integrated platform for event registration, online payment, automated QR-based e-ticket generation, and attendance tracking.
+SEAT is a web-based system designed to simplify event management through online registration, payment processing, QR-based e-ticket generation, and attendance tracking.
 
-It aims to improve event management efficiency, reduce manual administrative work, and provide a convenient ticketing experience for both event organizers and participants.
+## 🎯 Objectives
 
+- To automate event registration, payment, and e-ticket generation.
+- To reduce paper usage through QR-based digital tickets.
+- To provide an analytics dashboard for monitoring event performance and attendance.
 
+## ✨ Key Features
 
-🎯 System Objectives
+- **Event Management** – Create and manage events.
+- **Online Registration** – Register for events online.
+- **Payment Integration** – Process and verify online payments.
+- **QR E-Ticketing** – Generate unique QR-based tickets.
+- **Email Notifications** – Send tickets and event updates.
+- **Attendance Tracking** – Verify tickets using QR codes.
+- **Analytics Dashboard** – Monitor event statistics.
 
-To develop a web-based system that automates event registration, payment processing, and e-ticket generation.
+## 🛠️ Technologies Used
 
-To reduce paper ticket usage through a secure QR-based digital ticketing system.
+- HTML, CSS, JavaScript
+- PHP
+- MySQL
+- QR Code API
+- Payment Gateway
+- SMTP
 
-To provide an analytics dashboard for monitoring event performance and participant attendance.
+## 🔒 Confidentiality Notice
 
-
-
-✨ Key Features
-
-Event Management – Create, manage, and publish events.
-
-Online Registration – Allow participants to register for events online.
-
-Payment Integration – Support online payment processing and payment verification.
-
-QR-Based E-Ticketing – Automatically generate unique QR-coded e-tickets.
-
-Email Notifications – Send payment confirmations, event reminders, and digital tickets.
-
-Attendance Tracking – Verify participant tickets through QR codes.
-
-Analytics Dashboard – Monitor event performance and registration statistics.
-
-
-Modules:
-<img width="1008" height="490" alt="image" src="https://github.com/user-attachments/assets/74c0f7af-ffc0-4bfd-b677-e6d992735829" />
+The complete source code is not publicly uploaded to maintain project confidentiality. This repository is intended for portfolio and demonstration purposes.
 
 
 
-System Snapshot:
+
+## System Snapshot:
 
 Browse Event
 <img width="990" height="402" alt="image" src="https://github.com/user-attachments/assets/92e3bf23-21cc-46b6-89cb-3682e57080a6" />
